@@ -30,9 +30,9 @@
     "framer-motion": "^12.23.21",
     "graphql": "^16.11.0",
     "lexical": "^0.38.2",
-    "mongoose": "^8.18.2",
-    "next": "15.5.7",
-    "nodemailer": "^7.0.6",
+    "mongoose": "^8.24.7",
+    "next": "15.5.29",
+    "nodemailer": "^10.1.4",
     "prettier": "^3.6.2",
     "pug": "^3.0.3",
     "react": "19.1.0",
@@ -44,7 +44,7 @@
     "remark-gfm": "^4.0.1",
     "sass": "^1.93.0",
     "validator": "^13.15.15",
-    "zod": "^4.1.11"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
@@ -70,7 +70,7 @@
     "jest": "^30.2.0",
     "jiti": "^2.6.0",
     "msw": "^2.11.3",
-    "netlify-cli": "^17.4.0",
+    "netlify-cli": "^27.22.0",
     "postcss": "^8.5.6",
     "tailwindcss": "^4.1.13",
     "typescript": "^5",
