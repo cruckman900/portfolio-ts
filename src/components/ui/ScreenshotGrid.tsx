@@ -40,6 +40,8 @@ export default function ScreenshotGrid({ screenshots }: ScreenshotGridProps) {
                         className={`${styles.card} ${activeIndex === i ? styles.active : ""}`}
                         onClick={() => setActiveIndex(i)}
                     >
+                        {/* Native images preserve animated GIFs and intrinsic aspect ratios for variable-sized screenshots. */}
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img src={shot.src} alt={shot.title} />
                         <p>{shot.src.split("/").pop()}</p>
                     </div>
@@ -50,6 +52,8 @@ export default function ScreenshotGrid({ screenshots }: ScreenshotGridProps) {
                 <div className={styles.modalOverlay} onClick={() => setActiveIndex(null)}>
                     <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
                         <div className={styles.modalLeft}>
+                            {/* Keep the full-size animated screenshot at its natural aspect ratio in the modal. */}
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img src={active.src} alt={active.title} className={styles.modalImage} />
                         </div>
 

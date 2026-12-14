@@ -1,10 +1,11 @@
 import React, { ReactNode, useState, useEffect } from 'react'
 import { useTheme } from '@/context/ThemeContext'
 import Head from 'next/head'
+import { useRouter } from 'next/router'
+import TechnologyBackground from './TechnologyBackground'
 import Navbar from './Navbar'
 import Footer from './Footer'
 import styles from './Layout.module.scss'
-import "@/styles/layout/layout.scss"
 
 type Props = {
     children: ReactNode;
@@ -12,6 +13,7 @@ type Props = {
 
 const Layout: React.FC<Props> = ({ children }) => {
     const { theme } = useTheme()
+    const { pathname } = useRouter()
     const [heroText, setHeroText] = useState('')
 
     const [isHydrated, setIsHydrated] = useState(false)
@@ -62,15 +64,18 @@ const Layout: React.FC<Props> = ({ children }) => {
                 <title>LinearDescent | Poetic Survival Through Code, Art & Memoir</title>
             </Head>
             <div className='container'>
-                <header className='header'><Navbar className="navbar" /></header>
-                <section data-theme={theme} className={styles.content}>
-                    <div className={styles.heroImage}>
-                        <div className={styles.leftSpacer}></div>
-                        <div className={styles.heroText}>
-                            <span>{heroText}</span>
+                <header data-theme={theme} className={`header ${styles.header}`}><Navbar className="navbar" /></header>
+                <section data-theme={theme} className={`${styles.content} ${pathname === '/' ? styles.withHero : ''}`}>
+                    <TechnologyBackground quiet={pathname === '/resume'} />
+                    {pathname === '/' && (
+                        <div className={`${styles.heroImage} ${styles.foreground}`}>
+                            <div className={styles.leftSpacer}></div>
+                            <div className={styles.heroText}>
+                                <span>{heroText}</span>
+                            </div>
                         </div>
-                    </div>
-                    <main className='content'>{children}</main>
+                    )}
+                    <main className={`content ${styles.foreground}`}>{children}</main>
                 </section>
                 <div className='footer'><Footer /></div>
             </div>

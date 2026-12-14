@@ -11,9 +11,10 @@ export default function ResumePage() {
             <Section>
                 <div className={styles.resumeHeader}>
                     <h1 style={{ margin: 0, padding: 0 }}>{resumeData.name}</h1>
+                    <p className={styles.jobTitle}>{resumeData.title}</p>
                     <p className={styles.tagline}>{resumeData.tagline}</p>
                     <ul>
-                        <li><i className="fas fa-map-marker-alt"></i>{resumeData.contact.location}</li>
+                        {resumeData.contact.location && <li><i className="fas fa-map-marker-alt"></i>{resumeData.contact.location}</li>}
                         <li><i className="fas fa-envelope"></i><a href={`mailto:${resumeData.contact.email}`}>{resumeData.contact.email}</a></li>
                         <li><i className="fas fa-phone"></i><a href={`tel:+1${resumeData.contact.phone.replace(/[\s()-]/g, "")}`}>{resumeData.contact.phone}</a></li>
                         <li><i className="fas fa-globe"></i><a href={resumeData.contact.website} target='_blank'>{resumeData.contact.website.substring(8)}</a></li>
@@ -79,13 +80,15 @@ export default function ResumePage() {
                     {resumeData.experience.map((exp, i) =>
                     (
                         <article className={styles.noBreakInside} key={i}>
-                            <h3>{exp.title} &mdash; {exp.company}</h3>
+                            <h3>{[exp.company, exp.title].filter(Boolean).join(' — ')}</h3>
                             <div><i>{exp.dates}</i></div>
-                            <ul>
-                                {exp.details.map((item, j) => (
-                                    <li key={j}>{item}</li>
-                                ))}
-                            </ul>
+                            {exp.details.length > 0 && (
+                                <ul>
+                                    {exp.details.map((item, j) => (
+                                        <li key={j}>{item}</li>
+                                    ))}
+                                </ul>
+                            )}
                         </article>
                     )
                     )}
@@ -107,7 +110,7 @@ export default function ResumePage() {
                 <div className={styles.section}>
                     {resumeData.projects.map((list, i) => (
                         <article key={i}>
-                            <h3>{list.genre}</h3>
+                            {list.genre && <h3>{list.genre}</h3>}
 
                             {list.projects.map((project, j) => (
                                 <div key={j} className={styles.noBreakInside}>

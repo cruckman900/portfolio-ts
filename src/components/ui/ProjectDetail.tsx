@@ -19,6 +19,8 @@ export default function ProjectDetail() {
         <article className={styles.detail}>
             {/* Title */}
             <h1>
+                {/* Native image preserves the badge's intrinsic dimensions; image optimization is disabled site-wide. */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={project.image} alt={project.title} />
                 <span>{project.title}</span>
             </h1>

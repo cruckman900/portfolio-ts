@@ -1,9 +1,10 @@
 {
   "icon": "fa-solid fa-dragon",
-  "name": "Christopher Ruckman",
+  "name": "Christopher L Ruckman",
+  "title": "Senior Full-Stack Software Engineer",
   "tagline": "Pursuing opportunities to architect and build robust, high‑performance systems that support real‑world operations and long‑term organizational growth.",
   "contact": {
-    "location": "Greater Pittsburgh Region",
+    "location": "",
     "email": "cruckman900@gmail.com",
     "phone": "(740) 827-2743",
     "website": "https://lineardescent.netlify.app",
@@ -32,7 +33,7 @@
     },
     {
       "section": "Testing & Quality",
-      "content": "XUnit, Moq, integration testing, structured logging (Serilog), peer code reviews, CI-based validation."
+      "content": "xUnit, Moq, integration testing, structured logging (Serilog), peer code reviews, CI-based validation."
     },
     {
       "section": "Creative & UX",
@@ -49,7 +50,7 @@
     {
       "school": "WV Northern Community College",
       "url": "https://www.wvncc.edu",
-      "degree": "AAS – Computer Programming & System Development",
+      "degree": "AAS – Computer Programming and System Development",
       "dates": "2003 – 2005"
     }
   ],
@@ -76,23 +77,21 @@
   ],
   "experience": [
     {
-      "title": "Senior Software Engineer & Systems Architect",
-      "company": "Self-Directed Projects",
-      "dates": "Mar 2022 – Present",
-      "details": [
-        "Architecting Business As Usual (BAU), a full-scale multi-tenant SaaS ERP platform with 40+ domain modules spanning Financials, HR, Operations, CRM, Inventory, Logistics, and industry-specific verticals.",
-        "Designed a microservice ecosystem with tenant-per-database isolation, event-driven communication, dynamic module discovery, and a unified API gateway.",
-        "Built a cost-optimized AWS deployment model (EC2, RDS, S3, CloudFront, EventBridge) running under $100/month while supporting dozens of independently deployable services.",
-        "Developed Admin/Main applications using Blazor and MVC with dynamic micro-frontend loading, theme engines, and runtime module composition.",
-        "Implemented CI/CD pipelines using GitHub Actions → S3 → CodeDeploy, enabling zero-downtime deployments and contributor-friendly workflows.",
-        "Building BAU Mobile: native Android and iOS applications consuming the same gateway-driven microservice architecture.",
-        "Developed NEXTRiff, a React/TypeScript + FastAPI platform for music tab creation, parsing, and playback with a modular backend and cloud asset pipeline."
-      ]
+      "title": "Senior Software Engineer",
+      "company": "Mphasis",
+      "dates": "Mar 2026 – Present",
+      "details": []
     },
     {
-      "title": "Android Developer",
-      "company": "Walmart, Google, Wayfair (via Enhance IT)",
-      "dates": "Sept 2020 – Feb 2022",
+      "title": "Career Break",
+      "company": "",
+      "dates": "Feb 2022 – Mar 2026",
+      "details": []
+    },
+    {
+      "title": "",
+      "company": "Enhance IT",
+      "dates": "Sep 2020 – Feb 2022",
       "details": [
         "Delivered production Android features using Kotlin/Java, including Chromecast SDK integrations and scalable MVVM-based components.",
         "Collaborated in enterprise engineering workflows with code reviews, unit testing, and iterative feature delivery.",
@@ -110,6 +109,16 @@
       ]
     },
     {
+      "title": "Photo Lab Associate",
+      "company": "Walmart",
+      "dates": "Aug 2017 – Apr 2018",
+      "details": [
+        "Assisted customers with photo printing and digital services, ensuring high-quality output and customer satisfaction.",
+        "Maintained and operated photo lab equipment, troubleshooting technical issues as needed.",
+        "Managed inventory and organized workspaces to optimize efficiency and workflow."
+      ]
+    },
+    {
       "title": "Full-Stack Developer",
       "company": "Challenger Learning Center",
       "dates": "Jan 2018 – May 2019 & Nov 2013 – Jan 2017",
@@ -122,7 +131,7 @@
   ],
   "projects": [
     {
-      "genre": "Portfolio Projects",
+      "genre": "",
       "projects": [
         {
           "name": "Business As Usual (BAU)",
@@ -140,7 +149,7 @@
           "username": "admin",
           "password": "password",
           "notes": "",
-          "tech": "ASP.NET Core, C#, MVC, Blazor Server, Entity Framework Core, SQL Server, Docker, AWS EC2/RDS/S3/CloudFront/EventBridge, GitHub Actions CI/CD, Serilog, Nginx, Native Android & iOS clients.",
+          "tech": "ASP.NET Core, C#, MVC, Blazor Server, Entity Framework Core, SQL Server, Docker, AWS EC2/RDS/S3/CloudFront/EventBridge, GitHub Actions CI/CD, Serilog, Nginx, Native Android and iOS clients.",
           "repos": [
             {
               "label": "web and api source code",

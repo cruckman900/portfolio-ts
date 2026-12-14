@@ -1,7 +1,36 @@
 @use "sass:string";
 
+.header {
+    @media screen {
+        border-bottom: 2px solid var(--accent);
+    }
+}
+
 .content {
+    position: relative;
+    isolation: isolate;
     background-color: var(--surface);
+
+    @media screen {
+        // Keep the decoration stationary while the main content scrolls.
+        display: grid;
+        grid-template-rows: minmax(0, 1fr);
+        min-height: 0;
+        overflow: hidden;
+    }
+}
+
+.withHero {
+    @media screen {
+        grid-template-rows: auto minmax(0, 1fr);
+    }
+}
+
+.foreground {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+    min-height: 0;
 }
 
 .heroImage {

@@ -1,25 +1,40 @@
 import js from '@eslint/js'
+import nextPlugin from '@next/eslint-plugin-next'
 import globals from 'globals'
 import tseslint from 'typescript-eslint'
 import { defineConfig } from 'eslint/config'
 
 export default defineConfig([
   {
-    files: ['**/*.{ts,tsx}'],
-    plugins: { js },
+    // A standalone ignore entry excludes generated files from every config.
+    ignores: [
+      '**/node_modules/**',
+      '.next/**',
+      '.netlify/**',
+      '.vercel/**',
+      'out/**',
+      'build/**',
+      'coverage/**',
+      'generated/**',
+      'next-env.d.ts',
+    ],
+  },
+  {
+    files: ['**/*.{ts,tsx,mts}'],
+    plugins: { js, '@next/next': nextPlugin },
     extends: ['js/recommended'],
     languageOptions: {
       ecmaVersion: 'latest',
       sourceType: 'module',
       parserOptions: {
         tsconfigRootDir: __dirname, // ✅ Explicit root
-        project: ['./tsconfig.json'], // or multiple if needed
       },
       globals: { ...globals.browser, ...globals.node },
     },
     rules: {
+      ...nextPlugin.configs.recommended.rules,
       semi: ['error', 'never'],
-      'no-console': 'warn',
+      'no-console': ['warn', { allow: ['warn', 'error'] }],
       'prefer-const': 'error',
       'react/react-jsx-scope': 'off',
       'eol-last': ['error', 'always'],
@@ -36,7 +51,6 @@ export default defineConfig([
         types: 'always',
       }],
     },
-    ignores: ['generated/**/*']
   },
   tseslint.configs.recommended,
 ])

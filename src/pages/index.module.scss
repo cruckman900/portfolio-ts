@@ -13,12 +13,16 @@
 
 .homepageModules {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    // Four cards fit at roughly 1200px; narrower containers wrap naturally.
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     gap: 2rem;
     padding: 2rem;
 }
 
 .module {
+    height: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
     background-color: var(--muted);
     border-left: 4px solid var(--text);
     padding: 1.5rem;
@@ -46,6 +50,7 @@
 }
 
 .cardLink {
+    min-width: 0;
     text-decoration: none;
 
     &:hover {

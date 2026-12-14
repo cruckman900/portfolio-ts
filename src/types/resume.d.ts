@@ -49,6 +49,7 @@ export interface ProjectsList {
 export interface Resume {
     icon: string;
     name: string;
+    title: string;
     tagline: string;
     contact: Contact;
     skills: Skill[];

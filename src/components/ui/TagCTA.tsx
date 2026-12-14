@@ -1,5 +1,6 @@
 // components/ui/TagCTA.tsx
 import styles from './TagCTA.module.scss'
+import Link from 'next/link'
 
 interface TagCTAProps {
     tag: string
@@ -52,9 +53,9 @@ export default function TagCTA({ tag }: TagCTAProps) {
     return (
         <div className={styles.tagCTA}>
             <p>{prompt}</p>
-            <a href="/contact" className={styles.ctaButton}>
+            <Link href="/contact" className={styles.ctaButton}>
                 Start a Conversation
-            </a>
+            </Link>
         </div>
     )
 }

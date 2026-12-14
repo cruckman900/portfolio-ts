@@ -1,0 +1,151 @@
+.background {
+    --pointer-opacity: 0;
+
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    user-select: none;
+    opacity: 0.65;
+
+    &[data-quiet='true'] {
+        opacity: 0.2;
+
+        .aurora {
+            animation: none;
+        }
+
+        .pointer {
+            display: none;
+        }
+    }
+}
+
+.aurora {
+    position: absolute;
+    width: clamp(500px, 75vw, 900px);
+    height: clamp(500px, 75vw, 900px);
+    border-radius: 50%;
+    animation: drift 28s ease-in-out infinite alternate;
+}
+
+.teal {
+    top: -35%;
+    left: -20%;
+    background: radial-gradient(ellipse, rgba(45, 212, 191, 0.23), transparent 68%);
+}
+
+.violet {
+    top: 10%;
+    right: -25%;
+    background: radial-gradient(ellipse, rgba(167, 139, 250, 0.25), transparent 68%);
+    animation-delay: -12s;
+    animation-duration: 34s;
+}
+
+.blue {
+    bottom: -50%;
+    left: 25%;
+    background: radial-gradient(ellipse, rgba(56, 189, 248, 0.2), transparent 68%);
+    animation-delay: -20s;
+    animation-duration: 38s;
+}
+
+.grid {
+    position: absolute;
+    inset: 0;
+    opacity: 0.14;
+    background-image:
+        linear-gradient(rgba(148, 163, 184, 0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.5) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at center, black 15%, transparent 80%);
+}
+
+.nodes {
+    position: absolute;
+    inset: 0;
+    opacity: 0.65;
+    background:
+        radial-gradient(circle at 12% 24%, #5eead4 0 1px, transparent 3px),
+        radial-gradient(circle at 28% 72%, #38bdf8 0 1px, transparent 3px),
+        radial-gradient(circle at 58% 18%, #c4b5fd 0 1px, transparent 3px),
+        radial-gradient(circle at 78% 58%, #5eead4 0 1px, transparent 3px),
+        radial-gradient(circle at 91% 32%, #c4b5fd 0 1px, transparent 3px);
+}
+
+.pointer {
+    position: absolute;
+    inset: 0;
+    opacity: var(--pointer-opacity);
+    background: radial-gradient(280px circle at var(--pointer-x, 50%) var(--pointer-y, 50%),
+            rgba(56, 189, 248, 0.12),
+            transparent 75%);
+    transition: opacity 400ms ease;
+}
+
+// These existing themes use light surfaces, not just the "light" theme.
+:global([data-theme='light']),
+:global([data-theme='brownstone']),
+:global([data-theme='slate']),
+:global([data-theme='pink']),
+:global([data-theme='green']),
+:global([data-theme='red']) {
+    .background {
+        opacity: 0.4;
+
+        &[data-quiet='true'] {
+            opacity: 0.14;
+        }
+    }
+}
+
+@keyframes drift {
+    from {
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    to {
+        transform: translate3d(6%, 8%, 0) scale(1.12);
+    }
+}
+
+@media (max-width: 768px) {
+    .background {
+        .aurora {
+            animation: none;
+            opacity: 0.6;
+        }
+
+        .blue,
+        .nodes,
+        .pointer {
+            display: none;
+        }
+    }
+}
+
+@media (hover: none),
+(pointer: coarse) {
+    .pointer {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aurora {
+        animation: none;
+    }
+
+    .pointer {
+        display: none;
+        transition: none;
+    }
+}
+
+@media print {
+    .background {
+        display: none !important;
+    }
+}

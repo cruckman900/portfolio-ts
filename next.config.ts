@@ -2,13 +2,8 @@ import { Configuration } from 'webpack'
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  experimental: {
-    turbo: {
-      rules: {},
-    },
-  },
-  devIndicators: {
-    buildActivity: false,
+  turbopack: {
+    rules: {},
   },
   // 🔥Disable ALL caching in dev
   onDemandEntries: {

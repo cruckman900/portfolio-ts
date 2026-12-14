@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { AppProps } from 'next/app'
+import { GoogleAnalytics } from '@next/third-parties/google'
 import { ApolloProvider } from '@apollo/client/react'
 import { ThemeProvider } from '@/context/ThemeContext'
 import client from '@/lib/apolloClient'
@@ -36,6 +37,7 @@ const App = ({ Component, pageProps }: AppPropsWithLayout) => {
     return (
         // getLayout(
         <ThemeProvider>
+            <GoogleAnalytics gaId="G-GJ8GQCZRXJ" />
             <ApolloProvider client={client}>
                 {isHydrated ? (
                     <PageTransition>

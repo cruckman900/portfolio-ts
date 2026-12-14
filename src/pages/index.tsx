@@ -1,5 +1,6 @@
 // import { useState, useEffect } from 'react';
 import Layout from "@/components/layout/Layout"
+import Link from 'next/link'
 import styles from "./index.module.scss"
 
 export default function Index() {
@@ -12,14 +13,14 @@ export default function Index() {
             </section>
 
             <section className={styles.homepageModules}>
-                <a href="/books" className={styles.cardLink}>
+                <Link href="/books" className={styles.cardLink}>
                     <div className={styles.module}>
                         <h2>📚 Books</h2>
                         <p>
                             Raw, unflinching memoirs and poetic manifestos. My writing explores schizophrenia, addiction, and resilience—turning personal wreckage into public signal. <span className="tagline">Failure at Fifty</span> is just the beginning.
                         </p>
                     </div>
-                </a>
+                </Link>
 
                 <div className={styles.module}>
                     <h2>🎸 Guitar Music</h2>
@@ -35,14 +36,14 @@ export default function Index() {
                     </p>
                 </div>
 
-                <a href="/project" className={styles.cardLink}>
+                <Link href="/project" className={styles.cardLink}>
                     <div className={styles.module}>
                         <h2>💻 Code & Platforms</h2>
                         <p>
                             Full-stack engineering meets poetic architecture. I build modular, scalable systems with React, Next.js, Node, .NET, and Native Mobile apps—designed to feel alive, responsive, and expressive.
                         </p>
                     </div>
-                </a>
+                </Link>
             </section>
         </div>
     )
