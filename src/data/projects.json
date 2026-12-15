@@ -159,49 +159,154 @@
             {
                 "client (web)": [
                     {
-                        "title": "Login",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Login.gif",
-                        "desc": "Simple login page."
+                        "title": "Splash Screen",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(top).png",
+                        "desc": "Sign up, log in, download the app."
+                    },
+                    {
+                        "title": "Splash Screen",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(bottom).png",
+                        "desc": "Sign up, log in, download the app."
+                    },
+                    {
+                        "title": "Splash Screen",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(top-japanese).png",
+                        "desc": "Sign up, log in, download the app. Web version in Japanese - localized content and interface. 12 languages supported."
                     },
                     {
                         "title": "Dashboard",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard.gif",
-                        "desc": "Landing page after login. Displays all (allowed) modules, based on roles."
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard.png",
+                        "desc": "Modules and Insights at a glance. Module availability will depend on company module selection, user roles and permissions."
                     },
                     {
-                        "title": "HR Dashboard",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/HRLanding.gif",
-                        "desc": "List of HR-related modules."
+                        "title": "Platform Home",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Home).png",
+                        "desc": "Platform overview and navigation. Sub-module availability will depend on user roles and permissions."
                     },
                     {
-                        "title": "New Hire Onboarding",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/NewHireOnboarding.gif",
-                        "desc": "Multi-part information entry screen for gathering new employee details."
+                        "title": "Platform Home",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Home-german).png",
+                        "desc": "Platform overview and navigation. Sub-module availability will depend on user roles and permissions. Web version in German - localized content and interface. 12 languages supported."
                     },
                     {
-                        "title": "Employee Directory",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/EmployeeDirectory.gif",
-                        "desc": "List of employees with contact information."
+                        "title": "Platform (User Management)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(UserManagement).png",
+                        "desc": "Manage users and permissions."
                     },
                     {
-                        "title": "Benefits Management",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/BenefitsManagement.gif",
-                        "desc": "Toggle benefits offered by the company. May also be used to toggle benefits for a particular employee."
+                        "title": "Platform (Audit Logs)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(AuditLogs).png",
+                        "desc": "View and manage audit logs for user activities and system events."
                     },
                     {
-                        "title": "Hazard Dark Theme",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/HazardDarkTheme.gif",
-                        "desc": "One of many themes offered. All themes have light and dark variants."
+                        "title": "Platform (Notifications)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Notifications).png",
+                        "desc": "Manage platform notifications and alerts for users."
                     },
                     {
-                        "title": "Emerald Light Theme",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/EmeraldLightTheme.gif",
-                        "desc": "One of many themes offered. All themes have light and dark variants."
+                        "title": "Platform (Data Import)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-1a).png",
+                        "desc": "Import and manage database data within the platform. Choose the destination for the imported data."
                     },
                     {
-                        "title": "Responsive Layout",
-                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Responsive.gif",
-                        "desc": "The application is fully responsive, but there are going to be complete, native (Android/iOS) mobile versions of the software."
+                        "title": "Platform (Data Import)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-1b).png",
+                        "desc": "Import and manage database data within the platform. View the destination schema for the imported data."
+                    },
+                    {
+                        "title": "Platform (Data Import)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-2a).png",
+                        "desc": "Import and manage database data within the platform. Choose the file to import."
+                    },
+                    {
+                        "title": "Platform (Data Import)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-2b).png",
+                        "desc": "Import and manage database data within the platform. Match the imported data with the destination schema. Wizard helps guide the process even for not-so-clean imports."
+                    },
+                    {
+                        "title": "Platform (Data Import)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-3).png",
+                        "desc": "Import and manage database data within the platform. Preview the imported data before finalizing the import."
+                    },
+                    {
+                        "title": "Platform (Data Import)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-4).png",
+                        "desc": "Import and manage database data within the platform. Confirm and finalize the import."
+                    },
+                    {
+                        "title": "Platform (Reporting)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Reporting).png",
+                        "desc": "Generate and view reports within the platform. Customize report parameters and visualize data effectively."
+                    },
+                    {
+                        "title": "Platform (Integrations)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Integrations).png",
+                        "desc": "Manage and configure integrations within the platform. Connect to external services and automate workflows effectively."
+                    },
+                    {
+                        "title": "Platform (Integrations)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Integrations-hazard-dark).png",
+                        "desc": "Manage and configure integrations within the platform. Connect to external services and automate workflows effectively. Choose from 22 different, named themes - each with light and dark variants."
+                    },
+                    {
+                        "title": "Platform (Localization)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Localization).png",
+                        "desc": "Manage and configure localization settings within the platform. Adapt the platform to different languages and regions effectively."
+                    },
+                    {
+                        "title": "Platform Settings (General)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(general-gold-dark).png",
+                        "desc": "Manage and configure general platform settings. Customize the platform behavior and preferences effectively. Choose from 22 different, named themes - each with light and dark variants."
+                    },
+                    {
+                        "title": "Platform Settings (Security)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(security-jade-light).png",
+                        "desc": "Manage and configure security settings within the platform. Ensure platform security and compliance effectively. Choose from 22 different, named themes - each with light and dark variants."
+                    },
+                    {
+                        "title": "Platform Settings (Email)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(email).png",
+                        "desc": "Manage and configure email settings within the platform. Ensure email communication and notifications are set up effectively."
+                    },
+                    {
+                        "title": "Platform Settings (Notifications)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(notifications).png",
+                        "desc": "Manage and configure notification settings within the platform."
+                    },
+                    {
+                        "title": "Platform Settings (Backup)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(backup).png",
+                        "desc": "Manage and configure backup settings within the platform. Ensure backups are set up effectively."
+                    },
+                    {
+                        "title": "Platform Settings (Advanced)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(advanced).png",
+                        "desc": "Manage and configure advanced settings within the platform."
+                    },
+                    {
+                        "title": "Platform Settings (Advanced)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(advanced-hindi).png",
+                        "desc": "Manage and configure advanced settings within the platform. Web version in Hindi - localized content and interface. 12 languages supported."
+                    },
+                    {
+                        "title": "Dashboard (Learning Notifications)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard(learning-notifications).png",
+                        "desc": "Receive and view learning notifications within the dashboard."
+                    },
+                    {
+                        "title": "Dashboard (AI Assistant)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard(ai-assistant).png",
+                        "desc": "Interact with the AI Assistant within the dashboard for personalized insights and recommendations."
+                    },
+                    {
+                        "title": "Dashboard (Time Clock)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard(time-clock-punch-in).png",
+                        "desc": "Track and manage time entries within the dashboard using the time clock feature."
+                    },
+                    {
+                        "title": "Dashboard (Profile Menu)",
+                        "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard(profile-menu).png",
+                        "desc": "Access and manage your profile settings through the dashboard's profile menu."
                     }
                 ]
             }

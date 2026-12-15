@@ -1,8 +1,9 @@
 import { Html, Head, Main, NextScript } from 'next/document'
+import { fontVariables } from '@/lib/fonts'
 
 export default function Document() {
     return (
-        <Html>
+        <Html className={fontVariables}>
             <Head>
                 {/* Meta & SEO */}
                 <meta charSet="utf-8" />
@@ -78,15 +79,45 @@ export default function Document() {
                 <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ObsidianDark.gif" />
                 <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/RetroNeon.gif" />
                 {/* bau client (web) */}
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/BenefitsManagement.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/EmeraldLightTheme.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/EmployeeDirectory.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/HazardDarkTheme.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/HRLanding.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Login.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/NewHireOnboarding.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Responsive.gif" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(top).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(bottom).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(top-japanese).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Home).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Home-german).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(UserManagement).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(AuditLogs).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Notifications).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-1a).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-1b).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-2a).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-2b).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-3).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-4).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Reporting).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Integrations).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Integrations-hazard-dark).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Localization).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(general-gold-dark).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(security-jade-light).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(email).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(notifications).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(backup).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(advanced).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(advanced-hindi).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard(learning-notifications).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard(ai-assistant).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard(time-clock-punch-in).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard(profile-menu).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/UserProfile(personal-information).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/UserProfile(preferences).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/UserProfile(security).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/UserProfile(activity).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/CustomThemes.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Notifications.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Help&Support.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/Help&Support(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/HR(Home).png" />
 
                 {/* bau client (android) */}
                 <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Android/Dashboard.gif" />

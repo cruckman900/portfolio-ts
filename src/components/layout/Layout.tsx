@@ -3,6 +3,7 @@ import { useTheme } from '@/context/ThemeContext'
 import Head from 'next/head'
 import { useRouter } from 'next/router'
 import TechnologyBackground from './TechnologyBackground'
+import { motion, AnimatePresence } from 'framer-motion'
 import Navbar from './Navbar'
 import Footer from './Footer'
 import styles from './Layout.module.scss'
@@ -13,7 +14,7 @@ type Props = {
 
 const Layout: React.FC<Props> = ({ children }) => {
     const { theme } = useTheme()
-    const { pathname } = useRouter()
+    const { pathname, asPath } = useRouter()
     const [heroText, setHeroText] = useState('')
 
     const [isHydrated, setIsHydrated] = useState(false)
@@ -63,21 +64,30 @@ const Layout: React.FC<Props> = ({ children }) => {
             <Head>
                 <title>LinearDescent | Poetic Survival Through Code, Art & Memoir</title>
             </Head>
-            <div className='container'>
-                <header data-theme={theme} className={`header ${styles.header}`}><Navbar className="navbar" /></header>
+            <div data-theme={theme} className={`container ${styles.shell}`}>
+                <TechnologyBackground quiet={pathname === '/resume'} />
+                <header data-theme={theme} className={`header ${pathname === '/' ? '' : styles.header}`}><Navbar className="navbar" /></header>
                 <section data-theme={theme} className={`${styles.content} ${pathname === '/' ? styles.withHero : ''}`}>
-                    <TechnologyBackground quiet={pathname === '/resume'} />
                     {pathname === '/' && (
                         <div className={`${styles.heroImage} ${styles.foreground}`}>
-                            <div className={styles.leftSpacer}></div>
                             <div className={styles.heroText}>
-                                <span>{heroText}</span>
+                                <AnimatePresence mode="wait">
+                                    <motion.span
+                                        key={heroText}
+                                        initial={{ opacity: 0, y: 10 }}
+                                        animate={{ opacity: 1, y: 0 }}
+                                        exit={{ opacity: 0, y: -10 }}
+                                        transition={{ duration: 0.45, ease: 'easeOut' }}
+                                    >
+                                        {heroText}
+                                    </motion.span>
+                                </AnimatePresence>
                             </div>
                         </div>
                     )}
-                    <main className={`content ${styles.foreground}`}>{children}</main>
+                    <main key={asPath.split(/[?#]/)[0]} className={`content ${styles.foreground}`}>{children}</main>
                 </section>
-                <div className='footer'><Footer /></div>
+                <div data-theme={theme} className={`footer ${styles.foreground}`}><Footer /></div>
             </div>
         </>
     )

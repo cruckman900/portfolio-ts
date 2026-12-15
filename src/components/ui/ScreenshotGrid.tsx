@@ -1,4 +1,6 @@
 import { useState, useEffect } from "react"
+import { createPortal } from "react-dom"
+import { useTheme } from "@/context/ThemeContext"
 import styles from "./ScreenshotGrid.module.scss"
 import { ScreenshotItem } from "@/types/screenshot"
 
@@ -7,6 +9,7 @@ interface ScreenshotGridProps {
 }
 
 export default function ScreenshotGrid({ screenshots }: ScreenshotGridProps) {
+    const { theme } = useTheme()
     const [activeIndex, setActiveIndex] = useState<number | null>(null)
 
     const active = activeIndex !== null ? screenshots[activeIndex] : null
@@ -48,8 +51,8 @@ export default function ScreenshotGrid({ screenshots }: ScreenshotGridProps) {
                 ))}
             </div>
 
-            {active && (
-                <div className={styles.modalOverlay} onClick={() => setActiveIndex(null)}>
+            {active && createPortal(
+                <div data-theme={theme} className={styles.modalOverlay} onClick={() => setActiveIndex(null)}>
                     <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
                         <div className={styles.modalLeft}>
                             {/* Keep the full-size animated screenshot at its natural aspect ratio in the modal. */}
@@ -84,7 +87,8 @@ export default function ScreenshotGrid({ screenshots }: ScreenshotGridProps) {
                             </div>
                         </div>
                     </div>
-                </div>
+                </div>,
+                document.body
             )}
         </>
     )

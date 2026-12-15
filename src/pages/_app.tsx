@@ -40,21 +40,23 @@ const App = ({ Component, pageProps }: AppPropsWithLayout) => {
             <GoogleAnalytics gaId="G-GJ8GQCZRXJ" />
             <ApolloProvider client={client}>
                 {isHydrated ? (
-                    <PageTransition>
-                        <Layout>
-                            <Toaster
-                                position='top-right'
-                                toastOptions={{
-                                    style: {
-                                        background: 'var{--surface)',
-                                        color: 'var(--text)',
-                                        border: 'solid 1px var{--border)'
-                                    }
-                                }}
-                            />
+                    <Layout>
+                        <Toaster
+                            position='top-right'
+                            toastOptions={{
+                                style: {
+                                    background: 'var(--surface-raised)',
+                                    color: 'var(--text)',
+                                    border: '1px solid var(--border)',
+                                    borderRadius: 'var(--radius-md)',
+                                    boxShadow: 'var(--shadow-md)',
+                                }
+                            }}
+                        />
+                        <PageTransition>
                             <Component {...pageProps} />
-                        </Layout>
-                    </PageTransition>
+                        </PageTransition>
+                    </Layout>
                 ) : null}
             </ApolloProvider>
         </ThemeProvider>

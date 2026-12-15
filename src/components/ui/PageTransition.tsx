@@ -1,5 +1,5 @@
 // PageTransition.tsx
-import { AnimatePresence, motion } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import { useRouter } from 'next/router'
 
 interface Props {
@@ -8,19 +8,18 @@ interface Props {
 
 const PageTransition: React.FC<Props> = ({ children }) => {
   const router = useRouter()
+  const reduceMotion = useReducedMotion()
+  const pagePath = router.asPath.split(/[?#]/)[0]
 
   return (
-    <AnimatePresence mode="wait">
-      <motion.div
-        key={router.pathname}
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        exit={{ opacity: 0 }}
-        transition={{ duration: 0.3 }}
-      >
-        {children}
-      </motion.div>
-    </AnimatePresence>
+    <motion.div
+      key={pagePath}
+      initial={reduceMotion ? false : { opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: reduceMotion ? 0 : 0.3 }}
+    >
+      {children}
+    </motion.div>
   )
 }
 
