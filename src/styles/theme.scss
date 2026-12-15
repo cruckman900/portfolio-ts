@@ -9,6 +9,7 @@ $dark-theme: (
     bg: #121212,
     hero: url("/images/dark_hero.png"),
     surface: #1e1e1e,
+    surface-raised: #252525,
     accent: #00cc88,
     text: #e0e0e0,
     muted: #999999,
@@ -17,13 +18,14 @@ $dark-theme: (
 
 $light-theme: (
     icon: ☀️,
-    bg: #ffffff,
+    bg: #dcecf5,
     hero: url("/images/light_hero.png"),
-    surface: #f4f4f4,
-    accent: #0077cc,
-    text: #1a1a1a,
-    muted: #888888,
-    border: #dddddd
+    surface: #c5dfed,
+    surface-raised: #eaf5fa,
+    accent: #006b9d,
+    text: #152d3a,
+    muted: #496576,
+    border: #77a6bf
 );
 
 $hazard-theme: (
@@ -31,6 +33,7 @@ $hazard-theme: (
     bg: #1a1a1a,
     hero: url("/images/hazard_hero.png"),
     surface: #2a1f00,
+    surface-raised: #3b3114,
     accent: #ffcc00,
     text: #f5f5f5,
     muted: #d4c28a,
@@ -39,13 +42,14 @@ $hazard-theme: (
 
 $brownstone-theme: (
     icon: 🟤,
-    bg: #fdfaf6,
+    bg: #e2c9a9,
     hero: url("/images/brownstone_hero.png"),
-    surface: #f2ede7,
-    accent: #8b5e3c,
-    text: #3e2c1c,
-    muted: #a89c91,
-    border: #d6cfc7
+    surface: #eedbc2,
+    surface-raised: #fbefdc,
+    accent: #8e451d,
+    text: #352316,
+    muted: #6c4a31,
+    border: #c29565
 );
 
 $midnight-theme: (
@@ -53,6 +57,7 @@ $midnight-theme: (
     bg: #0b1c2c,
     hero: url("/images/midnight_hero.png"),
     surface: #132a3d,
+    surface-raised: #263b4d,
     accent: #3a6ea5,
     text: #e0e6ed,
     muted: #7a8ca3,
@@ -61,13 +66,14 @@ $midnight-theme: (
 
 $slate-theme: (
     icon: 🪨,
-    bg: #f8f9fa,
+    bg: #bfcbd5,
     hero: url("/images/slate_hero.png"),
-    surface: #e2e6ea,
-    accent: #5c6770,
-    text: #2e343b,
-    muted: #8a939b,
-    border: #cdd3d9
+    surface: #d3dde5,
+    surface-raised: #edf2f6,
+    accent: #355e79,
+    text: #24313a,
+    muted: #526777,
+    border: #8ba2b2
 );
 
 $purple-theme: (
@@ -75,6 +81,7 @@ $purple-theme: (
     bg: #1e1126,
     hero: url("/images/purple_hero.png"),
     surface: #2c1a3a,
+    surface-raised: #3d2c4a,
     accent: #a678d6,
     text: #f0eafc,
     muted: #bca6d0,
@@ -83,35 +90,38 @@ $purple-theme: (
 
 $pink-theme: (
     icon: 🌸,
-    bg: #fff5f9,
+    bg: #e9b9c9,
     hero: url("/images/pink_hero.png"),
-    surface: #fce4ec,
-    accent: #e91e63,
-    text: #3a2a33,
-    muted: #b88ca2,
-    border: #f3c1d7
+    surface: #f4d0dc,
+    surface-raised: #fff0f5,
+    accent: #b31450,
+    text: #3c1d2b,
+    muted: #75495b,
+    border: #d38ca3
 );
 
 $green-theme: (
     icon: 🌿,
-    bg: #f4fff7,
+    bg: #b7d8c1,
     hero: url("/images/green_hero.png"),
-    surface: #e0f2e9,
-    accent: #4caf50,
-    text: #1e2f23,
-    muted: #8aa89b,
-    border: #cde3d5
+    surface: #d0e8d6,
+    surface-raised: #eff8f0,
+    accent: #24733b,
+    text: #1e3525,
+    muted: #4d6954,
+    border: #85ad8d
 );
 
 $red-theme: (
     icon: 🔴,
-    bg: #fff4f4,
+    bg: #e5bfc0,
     hero: url("/images/red_hero.png"),
-    surface: #fbeaea,
-    accent: #c62828,
-    text: #2c1a1a,
-    muted: #a88a8a,
-    border: #e0c0c0
+    surface: #f2d5d4,
+    surface-raised: #fff0ef,
+    accent: #ad202a,
+    text: #3e1f22,
+    muted: #74474a,
+    border: #c9898d
 );
 
 .heroImage {

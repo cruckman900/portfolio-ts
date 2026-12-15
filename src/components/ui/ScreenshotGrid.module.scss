@@ -54,6 +54,7 @@
 }
 
 .modal {
+  position: relative;
   background: var(--surface-raised);
   color: var(--text);
   display: flex;
@@ -70,7 +71,36 @@
   }
 }
 
+.modalClose {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1.65rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+
+  &:hover {
+    background: var(--accent);
+    color: var(--surface);
+    border-color: var(--accent);
+    transform: rotate(90deg);
+  }
+}
+
 .modalLeft {
+  position: relative;
+
   @media screen and (min-width: 700px) {
     background-color: var(--surface);
     width: 70%;
@@ -81,13 +111,30 @@
   }
 }
 
+.zoomRegion {
+  position: absolute;
+  z-index: 1;
+  border: 2px solid var(--accent);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--surface) 65%, transparent), 0 0 12px var(--accent-glow);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.zoomRegionVisible {
+  opacity: 1;
+  visibility: visible;
+}
+
 .modalRight {
   @media screen and (min-width: 700px) {
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+    flex-direction: column;
     background-color: var(--surface-raised);
     width: 30%;
+    min-width: 0;
   }
 }
 
@@ -103,19 +150,105 @@
   width: 100%;
 }
 
+.magnifier {
+  position: relative;
+  width: min(100%, 220px);
+  flex-shrink: 0;
+  margin-top: auto;
+  aspect-ratio: 1;
+  align-self: center;
+  overflow: hidden;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: 0 0 0 2px var(--accent-soft), 0 0 18px var(--accent-glow);
+  opacity: 0;
+  visibility: hidden;
+
+  >img {
+    display: block;
+  }
+}
+
+.zoomActive .magnifier {
+  opacity: 1;
+  visibility: visible;
+}
+
+.magnifierHint {
+  position: absolute;
+  right: var(--space-2);
+  bottom: var(--space-2);
+  left: var(--space-2);
+  padding: 0.25rem 0.4rem;
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  color: var(--muted);
+  font-size: 0.68rem;
+  text-align: center;
+  pointer-events: none;
+}
+
 .modalText {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: var(--space-4);
   background: var(--surface-raised);
   word-wrap: normal;
   width: 100%;
+  height: 100%;
+  min-height: 0;
   padding: 1rem;
 
   h3 {
     margin-bottom: 0.5rem;
     color: var(--accent);
   }
+}
+
+.thumbnailDeck {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  margin-top: 0;
+}
+
+.deckThumbnail {
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  opacity: 0.62;
+  cursor: pointer;
+  transition: opacity var(--transition-fast), transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: calc(var(--radius-sm) - 2px);
+  }
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+}
+
+.currentThumbnail {
+  opacity: 1;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft), 0 0 12px var(--accent-glow);
+  transform: scale(1.08);
 }
 
 .navButtons {
@@ -150,6 +283,19 @@
   .modalImage {
     max-width: 100%;
     max-height: 300px;
+  }
+
+  .modalRight {
+    width: 100%;
+  }
+
+  .modalText {
+    height: auto;
+    width: 100%;
+  }
+
+  .magnifier {
+    margin-top: var(--space-3);
   }
 
   .navButtons {

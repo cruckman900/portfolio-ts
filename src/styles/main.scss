@@ -52,7 +52,6 @@
     --accent-light: color-mix(in srgb, var(--accent) 25%, var(--surface));
     --accent-dark: color-mix(in srgb, var(--accent) 72%, black);
     --accent-glow: color-mix(in srgb, var(--accent) 45%, transparent);
-    --surface-raised: color-mix(in srgb, var(--surface) 92%, white 8%);
     --border-soft: color-mix(in srgb, var(--border) 70%, transparent);
     --code-bg: color-mix(in srgb, var(--surface) 80%, black 20%);
 

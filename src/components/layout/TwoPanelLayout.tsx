@@ -10,7 +10,7 @@ interface TwoPanelLayoutProps {
 
 const TwoPanelLayout: React.FC<TwoPanelLayoutProps> = ({ className, left, right }) => {
     return (
-        <div className={`${styles.container} ${className}`}>
+        <div className={`${styles.container} ${className ?? ''}`}>
             <aside>
                 {left}
             </aside>

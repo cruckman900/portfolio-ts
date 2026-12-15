@@ -171,22 +171,22 @@
                     {
                         "title": "Splash Screen",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(top-japanese).png",
-                        "desc": "Sign up, log in, download the app. Web version in Japanese - localized content and interface. 12 languages supported."
+                        "desc": "Sign up, log in, download the app.[break][break]Web version in Japanese - localized content and interface.[break]12 languages supported."
                     },
                     {
                         "title": "Dashboard",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Dashboard.png",
-                        "desc": "Modules and Insights at a glance. Module availability will depend on company module selection, user roles and permissions."
+                        "desc": "Modules and Insights at a glance.[break][break]Module availability will depend on company module selection, user roles and permissions."
                     },
                     {
                         "title": "Platform Home",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Home).png",
-                        "desc": "Platform overview and navigation. Sub-module availability will depend on user roles and permissions."
+                        "desc": "Platform overview and navigation.[break][break]Sub-module availability will depend on user roles and permissions."
                     },
                     {
                         "title": "Platform Home",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Home-german).png",
-                        "desc": "Platform overview and navigation. Sub-module availability will depend on user roles and permissions. Web version in German - localized content and interface. 12 languages supported."
+                        "desc": "Platform overview and navigation.[break][break]Sub-module availability will depend on user roles and permissions.[break][break]Web version in German - localized content and interface.[break]12 languages supported."
                     },
                     {
                         "title": "Platform (User Management)",
@@ -206,32 +206,32 @@
                     {
                         "title": "Platform (Data Import)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-1a).png",
-                        "desc": "Import and manage database data within the platform. Choose the destination for the imported data."
+                        "desc": "Import and manage database data within the platform.[break][break]Choose the destination for the imported data."
                     },
                     {
                         "title": "Platform (Data Import)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-1b).png",
-                        "desc": "Import and manage database data within the platform. View the destination schema for the imported data."
+                        "desc": "Import and manage database data within the platform.[break][break]View the destination schema for the imported data."
                     },
                     {
                         "title": "Platform (Data Import)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-2a).png",
-                        "desc": "Import and manage database data within the platform. Choose the file to import."
+                        "desc": "Import and manage database data within the platform.[break][break]Choose the file to import."
                     },
                     {
                         "title": "Platform (Data Import)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-2b).png",
-                        "desc": "Import and manage database data within the platform. Match the imported data with the destination schema. Wizard helps guide the process even for not-so-clean imports."
+                        "desc": "Import and manage database data within the platform.[break][break]Match the imported data with the destination schema.[break][break]Wizard helps guide the process even for not-so-clean imports."
                     },
                     {
                         "title": "Platform (Data Import)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-3).png",
-                        "desc": "Import and manage database data within the platform. Preview the imported data before finalizing the import."
+                        "desc": "Import and manage database data within the platform.[break][break]Preview the imported data before finalizing the import."
                     },
                     {
                         "title": "Platform (Data Import)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(DataImport-4).png",
-                        "desc": "Import and manage database data within the platform. Confirm and finalize the import."
+                        "desc": "Import and manage database data within the platform.[break][break]Confirm and finalize the import."
                     },
                     {
                         "title": "Platform (Reporting)",
@@ -246,7 +246,7 @@
                     {
                         "title": "Platform (Integrations)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/Platform(Integrations-hazard-dark).png",
-                        "desc": "Manage and configure integrations within the platform. Connect to external services and automate workflows effectively. Choose from 22 different, named themes - each with light and dark variants."
+                        "desc": "Manage and configure integrations within the platform. Connect to external services and automate workflows effectively.[break][break]Choose from 22 different, named themes - each with light and dark variants."
                     },
                     {
                         "title": "Platform (Localization)",
@@ -256,12 +256,12 @@
                     {
                         "title": "Platform Settings (General)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(general-gold-dark).png",
-                        "desc": "Manage and configure general platform settings. Customize the platform behavior and preferences effectively. Choose from 22 different, named themes - each with light and dark variants."
+                        "desc": "Manage and configure general platform settings. Customize the platform behavior and preferences effectively.[break][break]Choose from 22 different, named themes - each with light and dark variants."
                     },
                     {
                         "title": "Platform Settings (Security)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(security-jade-light).png",
-                        "desc": "Manage and configure security settings within the platform. Ensure platform security and compliance effectively. Choose from 22 different, named themes - each with light and dark variants."
+                        "desc": "Manage and configure security settings within the platform. Ensure platform security and compliance effectively.[break][break]Choose from 22 different, named themes - each with light and dark variants."
                     },
                     {
                         "title": "Platform Settings (Email)",
@@ -286,7 +286,7 @@
                     {
                         "title": "Platform Settings (Advanced)",
                         "src": "/images/Project Screenshots/BusinessAsUsual/Web/Client/PlatformSettings(advanced-hindi).png",
-                        "desc": "Manage and configure advanced settings within the platform. Web version in Hindi - localized content and interface. 12 languages supported."
+                        "desc": "Manage and configure advanced settings within the platform.[break][break]Web version in Hindi - localized content and interface.[break]12 languages supported."
                     },
                     {
                         "title": "Dashboard (Learning Notifications)",

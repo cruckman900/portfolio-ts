@@ -1,3 +1,10 @@
+.container {
+    @media screen and (min-width: 601px) {
+        // The project section remains reachable below the two-panel résumé.
+        height: 100%;
+    }
+}
+
 .resumeHeader {
     margin: 0;
     padding: 0;
