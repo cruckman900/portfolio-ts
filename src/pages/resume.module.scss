@@ -1,7 +1,30 @@
 .container {
+    margin: 1rem;
+
     @media screen and (min-width: 601px) {
-        // The project section remains reachable below the two-panel résumé.
-        height: 100%;
+        margin: 0 auto;
+    }
+
+    @media print {
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+
+        * {
+            font-size: 0.8rem;
+        }
+
+        h1 {
+            font-size: 1.2rem;
+        }
+
+        h2 {
+            font-size: 1rem;
+        }
+
+        h3 {
+            font-size: 0.9rem;
+        }
     }
 }
 
@@ -20,11 +43,16 @@
 
         li {
             margin-bottom: 0.5rem;
+            justify-content: space-between;
+            display: flex;
+            flex-wrap: wrap;
         }
     }
 }
 
 .resume {
+    max-width: 800px;
+
     a:hover {
         color: var(--muted);
     }
@@ -46,7 +74,6 @@
     h3 {
         margin: 0;
         padding: 0;
-        font-size: 1rem;
     }
 }
 

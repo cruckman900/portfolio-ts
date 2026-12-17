@@ -66,18 +66,30 @@ export default function Document() {
 
                 {/* project screenshots */}
                 {/* bau admin (admin) */}
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Home.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Health.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/HealthDrawer.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/LogsCollapsed.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/LogsShowError.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ProvisionCompany(1).gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ProvisionCompany(2).gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Settings.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ContributorGold.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/LightModern.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ObsidianDark.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/RetroNeon.gif" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/SplashScreen.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Login.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/LoggedIn.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ProvisionCompany(1).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ProvisionCompany(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ViewCompanies.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/MergeCompanies.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ModuleUsage(1).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ModuleUsage(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/AddUser(1).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/AddUser(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/AddUser(3).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/ManageUsers.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/TranslationEditor(1).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/TranslationEditor(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Health(1).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Health(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Metrics(1).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Metrics(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Logs(1).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Logs(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/DependencyScan.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Settings.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Admin/Settings(gold).png" />
                 {/* bau client (web) */}
                 <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(top).png" />
                 <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Web/Client/SplashScreen(bottom).png" />
@@ -128,25 +140,30 @@ export default function Document() {
                 <link rel="preload" as="image" href="/images/Project Screenshots/BusinessAsUsual/Android/ThemeDrawer.gif" />
 
                 {/* nextriff */}
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/About.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/CombinedNotation.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/FileRename.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/FretboardAddingChords.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/FretboardInput.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Help.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Home.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/InstrumentAndTuning.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/KeyboardAddingNotes.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/KeyboardInput.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/LeftMenu.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/PlaybackControls.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/RedTheme.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/ScoreAndMeasure.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Settings.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/SlateTheme.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Splash.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/StaffRepresentation.gif" />
-                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/WorkspaceEmpty.gif" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/SplashScreen.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Home.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/About(1).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/About(2).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/About(3).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Help.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Register.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Login.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/ForgotPassword.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(menu).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Settings.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(Instrument-Tuning-guitar).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(Instrument-Tuning-drums).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(Score-Measure).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(Fretboard).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(Keyboard).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(Drums).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(Playback).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Workspace(Metadata).png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Tab.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Staff.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Combined.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/Print.png" />
+                <link rel="preload" as="image" href="/images/Project Screenshots/NextRiff/NoteEditor.png" />
 
                 {/* Structured Data */}
                 <script

@@ -82,7 +82,9 @@ a {
 @media print {
 
     html,
-    body {
+    body,
+    #__next,
+    .app-root {
         height: auto !important;
         overflow: visible !important;
     }
@@ -95,7 +97,7 @@ a {
     .content {
         overflow: visible !important;
         height: auto !important;
-        min-height: 100vh;
+        min-height: 0;
     }
 
     .header {

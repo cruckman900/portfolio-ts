@@ -134,6 +134,7 @@ export default function ProjectDetail() {
             {project.screenshots.length > 0 && (
                 <section>
                     <h2>Screenshots</h2>
+                    <h6>Click on a screenshot to enlarge it - Each section represents a group of related screenshots (click any image per section to view).</h6>
                     <ul style={{ listStyle: "none", padding: 0 }}>
                         {project.screenshots.map((group: ScreenshotGroup, index) => {
                             const groupName = Object.keys(group)[0]

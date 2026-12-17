@@ -4,28 +4,29 @@
   "title": "Senior Full-Stack Software Engineer",
   "tagline": "Pursuing opportunities to architect and build robust, high‑performance systems that support real‑world operations and long‑term organizational growth.",
   "contact": {
-    "location": "",
+    "location": "Columbus, OH",
     "email": "cruckman900@gmail.com",
     "phone": "(740) 827-2743",
     "website": "https://lineardescent.netlify.app",
+    "linkedin": "https://www.linkedin.com/in/christopher-l-ruckman/",
     "github": "https://github.com/cruckman900"
   },
   "skills": [
     {
       "section": "Architecture & Platform Engineering",
-      "content": "Microservices, multi-tenant SaaS design, event-driven systems, API gateway routing, domain-driven design, modular UI composition, cloud cost optimization."
+      "content": "MVC, MVVM, Clean Architecture, Microservices, multi-tenant SaaS design, event-driven systems, API gateway routing, domain-driven design, modular UI composition, cloud cost optimization."
     },
     {
       "section": "Web & Application Development",
-      "content": "ASP, ASP.NET (VB.NET, WebForms), ASP.NET Core (C#, MVC, Razor, Blazor), RESTful APIs, React, Next.js, Node.js, Kotlin, TypeScript/JavaScript."
+      "content": "ASP, ASP.NET (WebForms), ASP.NET Core (MVC, Razor, Blazor), RESTful APIs, React, Next.js, TypeScript/JavaScript."
     },
     {
       "section": "Cloud & Infrastructure",
-      "content": "AWS EC2/RDS/S3/CloudFront/EventBridge, Docker, GitHub Actions CI/CD, Nginx reverse proxy, environment-based configuration, observability pipelines."
+      "content": "AWS EC2/RDS/S3/CloudFront/EventBridge/RabbitMQ, Docker, GitHub Actions CI/CD, Nginx reverse proxy, environment-based configuration, observability pipelines."
     },
     {
       "section": "Backend Engineering",
-      "content": "Entity Framework Core, SQL Server, PostgreSQL, FastAPI, Python, Express, distributed logging, background workers, event publishing/consumption."
+      "content": "Entity Framework Core, SQL Server, PostgreSQL, FastAPI, Python, VB.NET, C#, Java, Kotlin, Swift, Node.js, Express, distributed logging, background workers, event publishing/consumption."
     },
     {
       "section": "Frontend Engineering",
@@ -33,7 +34,7 @@
     },
     {
       "section": "Testing & Quality",
-      "content": "xUnit, Moq, integration testing, structured logging (Serilog), peer code reviews, CI-based validation."
+      "content": "nUnit, xUnit, Moq, integration testing, structured logging (Serilog), peer code reviews, CI-based validation."
     },
     {
       "section": "Creative & UX",
@@ -54,42 +55,29 @@
       "dates": "2003 – 2005"
     }
   ],
-  "summary": "Senior software engineer and systems architect with 20+ years of experience designing resilient, scalable platforms for real-world business operations. I specialize in multi-tenant SaaS ecosystems, modular microservices, and cloud-native ERP architecture. My recent work includes Business As Usual (BAU), a full-service ERP platform with 40+ domain modules, event-driven workflows, tenant-per-database isolation, and a cost-optimized AWS deployment model running under $100/month. I build systems that scale, interfaces that empower, and workflows that endure.",
-  "achievements": [
-    {
-      "category": "Published Author",
-      "items": [
-        "Authored a three‑book series exploring resilience and personal transformation, including original cover design, thematic branding, and grassroots marketing."
-      ]
-    },
-    {
-      "category": "Legal Advocate",
-      "items": [
-        "Investigated litigation and consumer-targeted fraud, authored formal reports, and collaborated with regulatory agencies to support case integrity and public accountability."
-      ]
-    },
-    {
-      "category": "Continuous Professional Development",
-      "items": [
-        "Reinforced decades of engineering experience with modern, self‑directed mastery across cloud architecture, microservices, mobile development, and UI frameworks to remain current, relevant, and highly effective in today’s software landscape."
-      ]
-    }
-  ],
+  "summary": "Senior software engineer with 20+ years of experience designing resilient, scalable platforms for real-world business operations. I specialize in multi-tenant SaaS ecosystems, modular microservices, and cloud-native ERP architecture. My recent work includes Business As Usual (BAU), a full-service ERP platform with 40+ domain modules, event-driven workflows, tenant-per-database isolation, and a cost-optimized AWS deployment model running about $200/month. I build systems that scale, interfaces that empower, and workflows that endure.",
   "experience": [
     {
       "title": "Senior Software Engineer",
       "company": "Mphasis",
       "dates": "Mar 2026 – Present",
-      "details": []
+      "details": [
+        "Enhancing and optimizing existing software systems, implementing new features, and collaborating with cross-functional teams to deliver high-quality solutions.",
+        "Streamlining project testing to include Unit, Functional, Performance, Resilience, and Integration tests."
+      ]
     },
     {
       "title": "Career Break",
       "company": "",
       "dates": "Feb 2022 – Mar 2026",
-      "details": []
+      "details": [
+        "Took a career break to focus on personal development, skill enhancement, and exploration of emerging technologies in software engineering, 3D modeling, game development, and creative writing.",
+        "Engaged in self-directed learning and experimentation with cloud architecture, microservices, and modern UI frameworks to stay current with industry trends and began applying these skills in personal and collaborative projects.",
+        "Built two real-world projects, Business As Usual and NEXTRiff, applying cloud architecture, microservices, and modern UI frameworks, demonstrating practical proficiency and problem-solving skills."
+      ]
     },
     {
-      "title": "",
+      "title": "Android Developer",
       "company": "Enhance IT",
       "dates": "Sep 2020 – Feb 2022",
       "details": [
@@ -129,13 +117,33 @@
       ]
     }
   ],
+  "achievements": [
+    {
+      "category": "Published Author",
+      "items": [
+        "Authored a three‑book series exploring resilience and personal transformation, including original cover design, thematic branding, and grassroots marketing."
+      ]
+    },
+    {
+      "category": "Legal Advocate",
+      "items": [
+        "Investigated litigation and consumer-targeted fraud, authored formal reports, and collaborated with regulatory agencies to support case integrity and public accountability."
+      ]
+    },
+    {
+      "category": "Continuous Professional Development",
+      "items": [
+        "Reinforced decades of engineering experience with modern, self‑directed mastery across cloud architecture, microservices, mobile development, and UI frameworks to remain current, relevant, and highly effective in today’s software landscape."
+      ]
+    }
+  ],
   "projects": [
     {
       "genre": "",
       "projects": [
         {
           "name": "Business As Usual (BAU)",
-          "description": "A full-scale, multi-tenant SaaS ERP platform architected with modular microservices, tenant-per-database isolation, event-driven communication, and dynamic UI composition. BAU spans 40+ business domains across Financials, HR, Operations, CRM, Inventory, Logistics, and industry-specific verticals. Features include a Module Registry Service (MRS), unified API Gateway, micro-frontend loading, and a cost-optimized AWS deployment model running under $100/month.",
+          "description": "A full-scale, multi-tenant SaaS ERP platform architected with modular microservices, tenant-per-database isolation, event-driven communication, and dynamic UI composition. BAU spans 40+ business domains across Financials, HR, Operations, CRM, Inventory, Logistics, and industry-specific verticals. Features include a Module Registry Service (MRS), unified API Gateway, micro-frontend loading, a rich theming system, localization support in 12 languages, and a cost-optimized AWS deployment model running about $200/month.",
           "urls": [
             {
               "label": "Client App",
@@ -148,8 +156,8 @@
           ],
           "username": "admin",
           "password": "password",
-          "notes": "",
-          "tech": "ASP.NET Core, C#, MVC, Blazor Server, Entity Framework Core, SQL Server, Docker, AWS EC2/RDS/S3/CloudFront/EventBridge, GitHub Actions CI/CD, Serilog, Nginx, Native Android and iOS clients.",
+          "notes": "Currently offline but can be brought online for demonstration purposes.",
+          "tech": "ASP.NET Core, C#, MVC, Blazor Server, Entity Framework Core, SQL Server, Docker, AWS EC2/RDS/S3/CloudFront/EventBridge/RabbitMQ, GitHub Actions CI/CD, Serilog, Nginx, Native Android and iOS clients.",
           "repos": [
             {
               "label": "web and api source code",
@@ -176,8 +184,8 @@
           ],
           "username": "",
           "password": "",
-          "notes": "",
-          "tech": "FastAPI, Python, SQLModel, React/TypeScript, Cloudinary, modular API design, component-driven UI.",
+          "notes": "Fully functional and available for demonstration purposes. There is always room for further enhancements and feature additions.",
+          "tech": "FastAPI, Python, SQLModel, PostgreSQL, React/TypeScript, modular API design, component-driven UI.",
           "repos": [
             {
               "label": "front-end source code",
