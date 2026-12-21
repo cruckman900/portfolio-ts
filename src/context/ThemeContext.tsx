@@ -1,5 +1,11 @@
 // context/ThemeContext.tsx
 import React, { createContext, useContext, useState, useEffect } from 'react'
+import { themeOptions } from '@/data/themeOptions'
+
+const defaultTheme = 'dark'
+
+const isValidTheme = (value: string | null): value is string =>
+    themeOptions.some(option => option.value === value)
 
 interface ThemeContextType {
     theme: string;
@@ -7,25 +13,36 @@ interface ThemeContextType {
 }
 
 const ThemeContext = createContext<ThemeContextType>({
-    theme: 'dark',
+    theme: defaultTheme,
     setTheme: () => { },
 })
 
 export const ThemeProvider = ({ children }: { children: React.ReactNode }) => {
-    const [theme, setThemeState] = useState('dark')
+    const [theme, setThemeState] = useState(defaultTheme)
 
     const updateTheme = (val: string) => {
-        setThemeState(val)
-        localStorage.setItem('theme', val)
-        document.documentElement.setAttribute('data-theme', val)
+        const nextTheme = isValidTheme(val) ? val : defaultTheme
+        setThemeState(nextTheme)
+        document.documentElement.setAttribute('data-theme', nextTheme)
+        try {
+            localStorage.setItem('theme', nextTheme)
+        } catch {
+            // The theme still works for this visit if storage is unavailable.
+        }
         window.dispatchEvent(new Event('themeChange'))
     }
 
     useEffect(() => {
-        const stored = localStorage.getItem('theme')
-        if (stored) {
-            updateTheme(stored)
+        let stored: string | null = null
+        try {
+            stored = localStorage.getItem('theme')
+        } catch {
+            // Use the default when storage is blocked.
         }
+        const initialTheme = isValidTheme(stored) ? stored : defaultTheme
+        document.documentElement.setAttribute('data-theme', initialTheme)
+        setThemeState(initialTheme)
+        window.dispatchEvent(new Event('themeChange'))
     }, [])
 
     return (
